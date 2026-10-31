@@ -12,10 +12,10 @@
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [Firebase HostingのデプロイをWIFへ移行している](https://garsue.dev/posts/firebase-hosting-pr-preview-wif/)
 - [低コストな趣味](https://garsue.dev/posts/low-cost-hobby/)
 - [インテリアグリーン](https://garsue.dev/posts/interior-green-in-action/)
 - [照明の話、というかARTWORK STUDIOのGlowの話](https://garsue.dev/posts/lighting-in-action/)
-- [Facilitatorパターンの紹介](https://garsue.dev/posts/facilitator-pattern/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Languages and Tools:</h3>
