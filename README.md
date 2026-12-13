@@ -12,10 +12,10 @@
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [6畳の仕事部屋にラグが3枚ある話](https://garsue.dev/posts/rugs-in-action/)
 - [Firebase HostingのデプロイをWIFへ移行している](https://garsue.dev/posts/firebase-hosting-pr-preview-wif/)
 - [低コストな趣味](https://garsue.dev/posts/low-cost-hobby/)
 - [インテリアグリーン](https://garsue.dev/posts/interior-green-in-action/)
-- [照明の話、というかARTWORK STUDIOのGlowの話](https://garsue.dev/posts/lighting-in-action/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Languages and Tools:</h3>
